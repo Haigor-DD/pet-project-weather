@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+.venv
+venv
+env
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Airflow (if running locally)
+airflow.cfg
+airflow.db
+webserver_config.py
+logs/
+*/airflow.cfg
+*/airflow.db
+
+# Database (if using local SQLite)
+*.db
+*.sqlite3
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Data files (if any)
+*.csv
+*.json
+*.parquet
+data/

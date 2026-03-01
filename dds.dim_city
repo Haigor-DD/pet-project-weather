@@ -1,0 +1,18 @@
+INSERT INTO dds.dim_city (city_name) VALUES 
+('Kemerovo'),
+('Novokuznetsk'),
+('Mezhdurechensk'),
+('Prokopyevsk'),
+('Leninsk-Kuznetsky'),
+('Kiselyovsk'),
+('Yurga'),
+('Belovo'),
+('Anzhero-Sudzhensk'),
+('Tashtagol'),
+('Osinniki'),
+('Myski'),
+('Topki'),
+('Polysayevo'),
+('Kaltan'),
+('Mariinsk'),
+('Tayga');
