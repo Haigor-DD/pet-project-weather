@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 from dotenv import load_dotenv
 load_dotenv()
 
-API_KEY = os.getenv('OPENWEATHER_API_KEY', '991dc878b3e9ef3d16a6d1fe1ff435c3')
+API_KEY = os.getenv('OPENWEATHER_API_KEY', '{API}')
 
 # Список городов (должен совпадать с dds.dim_city)
 CITIES = [
